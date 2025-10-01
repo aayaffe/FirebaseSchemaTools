@@ -1,0 +1,50 @@
+{
+  "name": "firebase-schema-tools",
+  "version": "1.0.0",
+  "description": "AI-Powered Firebase Schema Generation - Intelligent tools for analyzing existing Firestore databases and generating comprehensive schemas with TypeScript interfaces and JSON schema definitions.",
+  "main": "schema-generator.js",
+  "scripts": {
+    "generate-schema": "node schema-generator.js",
+    "validate-schema": "node validate-schema.js",
+    "start": "node schema-generator.js",
+    "help": "node schema-generator.js --help"
+  },
+  "keywords": [
+    "firebase",
+    "firestore",
+    "schema",
+    "generator",
+    "typescript",
+    "json-schema",
+    "ai",
+    "openai",
+    "database",
+    "analysis"
+  ],
+  "author": "aayaffe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aayaffe/FirebaseSchemaTools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aayaffe/FirebaseSchemaTools/issues"
+  },
+  "homepage": "https://github.com/aayaffe/FirebaseSchemaTools#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "files": [
+    "schema-generator.js",
+    "validate-schema.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
